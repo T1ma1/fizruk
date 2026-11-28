@@ -1,0 +1,17 @@
+CLAUDE.md
+docs/
+.claude/
+.taste-skill/
+shots/
+.DS_Store
+*.zip
+# остатки первой версии
+assets/img/
+assets/system.css
+assets/system.js
+assets/ui/
+assets/motion/
+assets/moments/
+assets/layout/
+assets/backgrounds/
+assets/icons/

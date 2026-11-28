@@ -1,0 +1,305 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Fizruk — тренажёрный зал в Махачкале</title>
+<meta name="description" content="Два зала Fizruk в Махачкале: Гагарина, 25А и Акушинского, 295/1. Каждый день с 8:00 до 24:00. Разовая тренировка 300 ₽, абонемент на 10 посещений 2 000 ₽.">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Fizruk — тренажёрный зал в Махачкале">
+<meta property="og:description" content="Железо без выходных. Два зала, каждый день с 8:00 до 24:00, разовая тренировка 300 ₽.">
+<meta property="og:image" content="share.jpg">
+<meta property="og:locale" content="ru_RU">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#121314">
+<!-- демо для показа владельцу: убрать noindex на боевом домене -->
+<meta name="robots" content="noindex">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preload" href="assets/fonts/sofia-xcond-cyrillic.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="css/fonts.css">
+<link rel="stylesheet" href="css/style.css">
+<script>
+(function () {
+  var d = document.documentElement; d.classList.add('js');
+  var calm = window.matchMedia('(prefers-reduced-motion: reduce)').matches, seen = false;
+  try { seen = sessionStorage.getItem('fz-intro') === '1'; } catch (e) {}
+  if (!calm && !seen) d.classList.add('has-intro'); else d.classList.add('ready');
+  setTimeout(function () { d.classList.add('ready'); d.classList.remove('has-intro'); }, 6000);
+})();
+</script>
+</head>
+<body>
+
+<!-- ИНТРО: штанга, на которую навешивают блины -->
+<div class="intro" id="intro" aria-hidden="true">
+  <div class="intro__inner">
+    <p class="intro__kg"><span data-intro-kg>20</span><small>кг</small></p>
+    <div class="bb bb--intro" data-load="0">
+      <div class="bb__bar"></div>
+      <span class="bb__collar bb__collar--l"></span><span class="bb__collar bb__collar--r"></span>
+      <div class="bb__side bb__side--l"><i class="pl pl--25"></i><i class="pl pl--20"></i><i class="pl pl--15"></i><i class="pl pl--10"></i></div>
+      <div class="bb__side bb__side--r"><i class="pl pl--25"></i><i class="pl pl--20"></i><i class="pl pl--15"></i><i class="pl pl--10"></i></div>
+    </div>
+    <p class="intro__brand">FIZRUK</p>
+  </div>
+  <button class="intro__skip" type="button" tabindex="-1">Пропустить</button>
+</div>
+
+<a class="skip" href="#halls">К содержанию</a>
+
+<header class="top" id="header">
+  <a class="logo" href="#top" aria-label="Fizruk, на главную"><span class="logo__arc" aria-hidden="true"></span>FIZRUK</a>
+  <nav class="top__nav" aria-label="Основное меню">
+    <a href="#halls">Залы</a>
+    <a href="#iron">Железо</a>
+    <a href="#prices">Цены</a>
+    <a href="#hours">Режим</a>
+    <a href="#contacts">Контакты</a>
+  </nav>
+  <div class="top__side">
+    <p class="status" data-status><i></i><span>8:00–24:00</span></p>
+    <a class="btn btn--sm" href="#contacts">Как добраться</a>
+  </div>
+  <button class="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Меню"><i></i><i></i></button>
+</header>
+
+<div class="menu" id="menu" hidden>
+  <nav aria-label="Меню">
+    <a href="#halls"><small>01</small>Залы</a>
+    <a href="#iron"><small>02</small>Железо</a>
+    <a href="#prices"><small>03</small>Цены</a>
+    <a href="#hours"><small>04</small>Режим</a>
+    <a href="#contacts"><small>05</small>Контакты</a>
+  </nav>
+  <p class="menu__foot"><a href="tel:+79631555555">Гагарина: +7 963 155-55-55</a><a href="tel:+79887726870">Акушинского: +7 988 772-68-70</a></p>
+</div>
+
+<!-- ГРУЗОВОЙ СТЕК: навигация по разделам, штырь стоит на текущем -->
+<nav class="stack" aria-label="Разделы страницы">
+  <a href="#top" data-stack="top"><span>Старт</span><i></i></a>
+  <a href="#halls" data-stack="halls"><span>Залы</span><i></i></a>
+  <a href="#iron" data-stack="iron"><span>Железо</span><i></i></a>
+  <a href="#prices" data-stack="prices"><span>Цены</span><i></i></a>
+  <a href="#hours" data-stack="hours"><span>Режим</span><i></i></a>
+  <a href="#contacts" data-stack="contacts"><span>Контакты</span><i></i></a>
+</nav>
+
+<main>
+  <!-- РАЗМИНКА -->
+  <section class="hero" id="top" aria-labelledby="hero-h">
+    <div class="hero__photo" data-in="photo">
+      <img src="assets/photo/hero.jpg" alt="Стойка с гантелями под вывеской Fizruk Fitness в зале на Гагарина" width="900" height="1200" fetchpriority="high">
+    </div>
+    <div class="plate" aria-hidden="true">
+      <svg viewBox="0 0 200 200">
+        <circle cx="100" cy="100" r="98" fill="#2e7a4d"/>
+        <circle cx="100" cy="100" r="90" fill="none" stroke="#256540" stroke-width="2"/>
+        <circle cx="100" cy="100" r="54" fill="none" stroke="#256540" stroke-width="2"/>
+        <circle cx="100" cy="100" r="26" fill="#c9c9c6"/>
+        <circle cx="100" cy="100" r="11" fill="#121314"/>
+        <defs><path id="plate-arc" d="M100 100 m-70 0 a70 70 0 1 1 140 0 a70 70 0 1 1 -140 0"/></defs>
+        <text fill="#f26a1b" font-family="Sofia XC, sans-serif" font-weight="800" font-size="27" letter-spacing="3"><textPath href="#plate-arc" startOffset="0">FIZRUK · 10 KG · FIZRUK · 10 KG ·</textPath></text>
+      </svg>
+    </div>
+    <div class="hero__body">
+      <p class="hero__eyebrow" data-in="fade">Тренажёрные залы · Махачкала</p>
+      <h1 id="hero-h" class="hero__title">
+        <span class="ln"><span data-in="line" style="--i:0">Железо</span></span>
+        <span class="ln"><span data-in="line" style="--i:1">без <em>выходных</em></span></span>
+      </h1>
+      <div class="hero__row">
+        <p class="hero__lead" data-in="fade" style="--i:3">Два зала Fizruk: на Гагарина и на Акушинского. Открыты каждый день с&nbsp;8:00 до полуночи.</p>
+        <div class="hero__cta" data-in="fade" style="--i:4">
+          <a class="btn" href="#halls">Выбрать зал<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M2 8h11M9 3.5 13.5 8 9 12.5"/></svg></a>
+          <a class="btn btn--ghost" href="#prices">Смотреть цены</a>
+        </div>
+      </div>
+    </div>
+    <dl class="hero__facts" data-in="fade" style="--i:5">
+      <div><dt>Разовая тренировка</dt><dd>300 ₽</dd></div>
+      <div><dt>Каждый день</dt><dd>8:00–24:00</dd></div>
+      <div><dt>Яндекс Карты</dt><dd>4,9</dd></div>
+    </dl>
+  </section>
+
+  <!-- РЕМЕНЬ: бегущая строка -->
+  <div class="belt" aria-hidden="true">
+    <div class="belt__track">
+      <span>Силовые рамы</span><b></b><span>Гантели</span><b></b><span>Nautilus</span><b></b><span>Блочные тренажёры</span><b></b><span>Кардио</span><b></b><span>Маты и груши</span><b></b><span>Парилка</span><b></b><span>Бар с коктейлями</span><b></b>
+      <span>Силовые рамы</span><b></b><span>Гантели</span><b></b><span>Nautilus</span><b></b><span>Блочные тренажёры</span><b></b><span>Кардио</span><b></b><span>Маты и груши</span><b></b><span>Парилка</span><b></b><span>Бар с коктейлями</span><b></b>
+    </div>
+  </div>
+
+  <!-- ПОДХОД 01: ЗАЛЫ -->
+  <section class="sec halls" id="halls" aria-labelledby="halls-h">
+    <header class="sec__head">
+      <p class="tag"><b>Подход 01</b><span>Залы</span></p>
+      <h2 id="halls-h" class="h2" data-reveal="lines"><span class="ln"><span>Выберите</span></span> <span class="ln"><span>свой зал</span></span></h2>
+      <p class="sec__lead" data-reveal>Оба в Советском районе, оба работают с 8:00 до полуночи. Цены одинаковые.</p>
+    </header>
+    <div class="halls__grid">
+      <article class="hall" data-reveal="clip">
+        <img class="hall__bg" src="assets/photo/hall-gagarina.jpg" alt="Стойки с зелёными блинами Fizruk и зеркальная стена в зале на Гагарина" loading="lazy" width="900" height="1200">
+        <div class="hall__top"><span class="hall__n">Зал 01</span><span class="hall__rate">4,9 <small>· 156 оценок на Яндекс Картах</small></span></div>
+        <div class="hall__body">
+          <h3 class="hall__name">Гагарина, 25А</h3>
+          <p class="hall__about">Камерный силовой зал в цоколе. Вход со двора.</p>
+          <ul class="chips">
+            <li>Силовые рамы</li><li>Nautilus</li><li>Гантели</li><li>Кардио</li><li>Душ</li><li>Бар</li>
+          </ul>
+          <div class="hall__actions">
+            <a class="btn" href="tel:+79631555555">+7 963 155-55-55</a>
+            <a class="btn btn--ghost" href="https://yandex.ru/maps/org/fizruk/190564636479/" target="_blank" rel="noopener">Маршрут</a>
+          </div>
+        </div>
+      </article>
+      <article class="hall" data-reveal="clip" style="--d:.12s">
+        <img class="hall__bg" src="assets/photo/hall-akushinskogo.jpg" alt="Оранжевые буквы Fizruk над залом на Акушинского, квадратные лампы под потолком" loading="lazy" width="1280" height="960">
+        <div class="hall__top"><span class="hall__n">Зал 02</span><span class="hall__rate">4,6 <small>· 95 оценок на Яндекс Картах</small></span></div>
+        <div class="hall__body">
+          <h3 class="hall__name">Акушинского, 295/1</h3>
+          <p class="hall__about">Большой светлый зал на втором этаже.</p>
+          <ul class="chips">
+            <li>Свободные веса</li><li>Блоки и рамы</li><li>Маты и груши</li><li>Кардио</li><li>Парилка</li>
+          </ul>
+          <div class="hall__actions">
+            <a class="btn" href="tel:+79887726870">+7 988 772-68-70</a>
+            <a class="btn btn--ghost" href="https://yandex.ru/maps/org/fizruk_fitness/150286621114/" target="_blank" rel="noopener">Маршрут</a>
+          </div>
+        </div>
+      </article>
+    </div>
+  </section>
+
+  <!-- ПОДХОД 02: ЖЕЛЕЗО — горизонтальная «стойка» -->
+  <section class="iron" id="iron" aria-labelledby="iron-h">
+    <div class="iron__pin">
+      <header class="sec__head iron__head">
+        <p class="tag"><b>Подход 02</b><span>Железо</span></p>
+        <h2 id="iron-h" class="h2" data-reveal="lines"><span class="ln"><span>Всё для силовой</span></span></h2>
+        <p class="iron__count" aria-hidden="true"><b data-iron-now>01</b><i><u data-iron-bar></u></i><span>08</span></p>
+      </header>
+      <div class="iron__viewport" data-iron-viewport>
+        <ol class="iron__track" data-iron-track>
+          <li class="rack"><figure><img src="assets/photo/iron-ramy.jpg" alt="Силовая рама с зелёным блином Fizruk на 10 кг" loading="lazy" width="720" height="960"></figure><p><b>01</b>Силовые рамы<small>Гагарина</small></p></li>
+          <li class="rack"><figure><img src="assets/photo/iron-ganteli.jpg" alt="Длинный ряд гантелей вдоль зеркальной стены" loading="lazy" width="720" height="960"></figure><p><b>02</b>Гантельный ряд<small>Гагарина</small></p></li>
+          <li class="rack"><figure><img src="assets/photo/iron-bliny.jpg" alt="Т-гриф и цветные блины Fizruk на стойках" loading="lazy" width="720" height="960"></figure><p><b>03</b>Блины Fizruk<small>Гагарина</small></p></li>
+          <li class="rack"><figure><img src="assets/photo/iron-gak.jpg" alt="Гак-тренажёр и стойки для приседаний" loading="lazy" width="720" height="960"></figure><p><b>04</b>Гак и присед<small>Гагарина</small></p></li>
+          <li class="rack"><figure><img src="assets/photo/iron-bloki.jpg" alt="Блочная стойка с логотипом Fizruk" loading="lazy" width="720" height="960"></figure><p><b>05</b>Блоки и кроссовер<small>Гагарина</small></p></li>
+          <li class="rack"><figure><img src="assets/photo/iron-nautilus.jpg" alt="Ряд серых тренажёров Nautilus с оранжевыми сиденьями" loading="lazy" width="720" height="960"></figure><p><b>06</b>Тренажёры Nautilus<small>Гагарина</small></p></li>
+          <li class="rack"><figure><img src="assets/photo/iron-kardio.jpg" alt="Беговые дорожки под надписью Cardio Training" loading="lazy" width="720" height="960" style="object-position:50% 15%"></figure><p><b>07</b>Кардиозона<small>Гагарина</small></p></li>
+          <li class="rack"><figure><img src="assets/photo/iron-akushinskogo.jpg" alt="Силовая рама с блинами Fizruk в большом зале на Акушинского" loading="lazy" width="1280" height="960" style="object-position:68% 50%"></figure><p><b>08</b>Рамы и скамьи<small>Акушинского</small></p></li>
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- ПОДХОД 03: ЦЕНЫ — соберите штангу -->
+  <section class="sec prices" id="prices" aria-labelledby="prices-h">
+    <header class="sec__head">
+      <p class="tag"><b>Подход 03</b><span>Цены</span></p>
+      <h2 id="prices-h" class="h2" data-reveal="lines"><span class="ln"><span>Навесьте</span></span> <span class="ln"><span>свой вес</span></span></h2>
+      <p class="sec__lead" data-reveal>Абонемент считается по посещениям, а не по дням. Чем больше блинов на грифе, тем дешевле каждая тренировка.</p>
+    </header>
+
+    <div class="deck" data-reveal="clip">
+      <div class="deck__top">
+        <p class="deck__price"><span data-price>2 000</span><small>₽</small></p>
+        <dl class="deck__stats">
+          <div><dt>За тренировку</dt><dd><span data-per>200</span> ₽</dd></div>
+          <div><dt>Экономия</dt><dd><span data-save>1 000</span> ₽</dd></div>
+        </dl>
+      </div>
+      <div class="bb bb--deck" data-load="2" data-bb aria-hidden="true">
+        <div class="bb__bar"></div>
+        <span class="bb__collar bb__collar--l"></span><span class="bb__collar bb__collar--r"></span>
+        <div class="bb__side bb__side--l"><i class="pl pl--25"></i><i class="pl pl--20"></i><i class="pl pl--15"></i><i class="pl pl--10"></i></div>
+        <div class="bb__side bb__side--r"><i class="pl pl--25"></i><i class="pl pl--20"></i><i class="pl pl--15"></i><i class="pl pl--10"></i></div>
+      </div>
+      <div class="deck__floor" aria-hidden="true"></div>
+    </div>
+
+    <fieldset class="plans">
+      <legend class="vh">Выберите абонемент</legend>
+      <label class="plan"><input type="radio" name="plan" value="1" data-n="1" data-price="300"><span class="plan__box"><b>Разовая</b><span>1 тренировка</span><strong>300 ₽</strong></span></label>
+      <label class="plan"><input type="radio" name="plan" value="2" data-n="10" data-price="2000" checked><span class="plan__box"><b>10 посещений</b><span>200 ₽ за тренировку</span><strong>2 000 ₽</strong></span></label>
+      <label class="plan"><input type="radio" name="plan" value="3" data-n="13" data-price="2400"><span class="plan__box"><b>13 посещений</b><span>185 ₽ за тренировку</span><strong>2 400 ₽</strong></span></label>
+      <label class="plan"><input type="radio" name="plan" value="4" data-n="20" data-price="3200"><span class="plan__box"><b>20 посещений</b><span>160 ₽ за тренировку</span><strong>3 200 ₽</strong></span></label>
+    </fieldset>
+    <p class="prices__note">Цены одинаковые в обоих залах. Абонемент оформляет администратор на месте. <a href="#contacts">Телефоны залов</a></p>
+  </section>
+
+  <!-- ПОДХОД 04: РЕЖИМ — таймер -->
+  <section class="sec hours" id="hours" aria-labelledby="hours-h">
+    <div class="hours__text">
+      <p class="tag"><b>Подход 04</b><span>Режим</span></p>
+      <h2 id="hours-h" class="h2" data-reveal="lines"><span class="ln"><span>16 часов</span></span> <span class="ln"><span>в день</span></span></h2>
+      <p class="sec__lead" data-reveal>С восьми утра до полуночи, без выходных. Мужских и женских дней нет: приходите, когда удобно.</p>
+      <dl class="board">
+        <div><dt>зала</dt><dd data-count="2">2</dd></div>
+        <div><dt>часов в день</dt><dd data-count="16">16</dd></div>
+        <div><dt>дней в неделю</dt><dd data-count="7">7</dd></div>
+        <div><dt>на Яндекс Картах</dt><dd data-count="4.9">4,9</dd></div>
+      </dl>
+    </div>
+    <div class="dial" data-dial>
+      <svg viewBox="0 0 400 400" role="img" aria-label="Циферблат суток: залы открыты с 8:00 до 24:00">
+        <circle class="dial__ring" cx="200" cy="200" r="170"/>
+        <circle class="dial__open" cx="200" cy="200" r="170" transform="rotate(30 200 200)" pathLength="100"/>
+        <g class="dial__ticks" data-dial-ticks></g>
+        <g class="dial__hand" data-dial-hand><line x1="200" y1="12" x2="200" y2="52"/><circle cx="200" cy="30" r="9"/></g>
+      </svg>
+      <div class="dial__center">
+        <p class="dial__now">Сейчас <span data-dial-time>—:—</span></p>
+        <p class="dial__state" data-dial-state>8:00–24:00</p>
+        <p class="dial__left" data-dial-left>каждый день</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ПОДХОД 05: КОНТАКТЫ -->
+  <section class="sec contacts" id="contacts" aria-labelledby="contacts-h">
+    <header class="sec__head">
+      <p class="tag"><b>Подход 05</b><span>Контакты</span></p>
+      <h2 id="contacts-h" class="h2" data-reveal="lines"><span class="ln"><span>Приходите</span></span> <span class="ln"><span>на первую</span></span></h2>
+      <p class="sec__lead" data-reveal>Разовая тренировка стоит 300 ₽. Позвоните в зал, если хотите заниматься с тренером.</p>
+    </header>
+    <div class="places">
+      <article class="place">
+        <a class="place__photo" href="https://yandex.ru/maps/org/fizruk/190564636479/" target="_blank" rel="noopener" data-reveal="clip"><img src="assets/photo/vhod-gagarina.jpg" alt="Вход в зал на Гагарина: двор, стена с граффити Fizruk и винтовая лестница" loading="lazy" width="960" height="720"></a>
+        <h3 class="place__name">Гагарина, 25А</h3>
+        <p class="place__how">Вход со двора. Ориентир: стена с граффити Fizruk, зал в цоколе.</p>
+        <a class="place__tel" href="tel:+79631555555">+7 963 155-55-55</a>
+        <div class="place__actions">
+          <a class="btn" href="https://yandex.ru/maps/org/fizruk/190564636479/" target="_blank" rel="noopener">Маршрут<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></a>
+          <a class="btn btn--ghost" href="tel:+79631555555">Позвонить</a>
+        </div>
+      </article>
+      <article class="place">
+        <a class="place__photo" href="https://yandex.ru/maps/org/fizruk_fitness/150286621114/" target="_blank" rel="noopener" data-reveal="clip" style="--d:.12s"><img src="assets/photo/vhod-akushinskogo.jpg" alt="Вход в зал на Акушинского: жёлтое двухэтажное здание, дверь под кованым козырьком" loading="lazy" width="960" height="720"></a>
+        <h3 class="place__name">Акушинского, 295/1</h3>
+        <p class="place__how">Жёлтое двухэтажное здание, дверь под кованым козырьком. Зал на втором этаже.</p>
+        <a class="place__tel" href="tel:+79887726870">+7 988 772-68-70</a>
+        <div class="place__actions">
+          <a class="btn" href="https://yandex.ru/maps/org/fizruk_fitness/150286621114/" target="_blank" rel="noopener">Маршрут<svg viewBox="0 0 16 16" aria-hidden="true"><path d="M4 12 12 4M5.5 4H12v6.5"/></svg></a>
+          <a class="btn btn--ghost" href="https://wa.me/79887726870" target="_blank" rel="noopener">WhatsApp</a>
+        </div>
+      </article>
+    </div>
+  </section>
+</main>
+
+<footer class="foot">
+  <p class="foot__word" aria-hidden="true">FIZRUK</p>
+  <div class="foot__row">
+    <span>© 2026 Fizruk. Тренажёрные залы в Махачкале</span>
+    <span>Каждый день 8:00–24:00</span>
+    <a href="privacy.html">Конфиденциальность</a>
+  </div>
+</footer>
+
+<a class="dock" href="#contacts" data-dock>Как добраться</a>
+
+<script src="js/main.js" defer></script>
+</body>
+</html>
