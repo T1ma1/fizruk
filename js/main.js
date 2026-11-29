@@ -167,7 +167,7 @@
 
   /* ---------- шапка, грузовой стек, параллакс, нижняя кнопка ---------- */
   var header = $('#header'), stack = $('.stack'), stackLinks = $$('.stack a'), navLinks = $$('.top__nav a');
-  var ids = ['top', 'halls', 'iron', 'prices', 'hours', 'contacts'], secs = ids.map(function (id) { return d.getElementById(id); });
+  var ids = ['top', 'halls', 'iron', 'prices', 'hours', 'faq', 'contacts'], secs = ids.map(function (id) { return d.getElementById(id); });
   var heroPhoto = $('.hero__photo'), plate = $('.plate'), dock = $('[data-dock]'), contacts = $('#contacts');
   var cur = -1;
   function frame() {

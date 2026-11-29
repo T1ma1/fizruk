@@ -144,7 +144,9 @@ ol, ul { padding: 0; list-style: none; }
 .plate svg { animation: spin 26s linear infinite; }
 @keyframes spin { to { transform: rotate(360deg); } }
 .hero__body { position: relative; z-index: 2; align-self: end; padding-bottom: clamp(24px, 3.4vh, 40px); }
-.hero__eyebrow { display: flex; align-items: center; gap: 14px; font-size: 13px; letter-spacing: .14em; text-transform: uppercase; color: var(--mute); }
+.hero__h1 { font: inherit; }
+.hero__title { display: block; }
+.hero__eyebrow { display: flex; align-items: center; gap: 14px; font: 400 13px/1.4 var(--text); letter-spacing: .14em; text-transform: uppercase; color: var(--mute); }
 .hero__eyebrow::before { content: ""; width: 36px; height: 2px; background: var(--acc); }
 .hero__title { margin: .1em 0 .16em -.02em; font: 800 clamp(72px, min(15.2vw, 27svh), 264px)/.84 var(--disp); text-transform: uppercase; }
 .hero__title em { font-style: normal; color: var(--acc); }
@@ -300,7 +302,29 @@ ol, ul { padding: 0; list-style: none; }
 .dial__state { font: 800 clamp(44px, 5.2vw, 80px)/.9 var(--disp); text-transform: uppercase; }
 .dial__left { font-size: 15px; color: var(--mute); }
 
-/* ---------- ПОДХОД 05: контакты ---------- */
+/* ---------- ПОДХОД 05: вопросы ---------- */
+.faq { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 7fr); align-items: start; gap: clamp(32px, 5vw, 80px); }
+.faq__head { position: sticky; top: calc(var(--top) + 36px); display: grid; gap: 22px; }
+.faq__head .h2 { font-size: clamp(56px, 7.6vw, 128px); }
+.q { border-top: 1px solid var(--line); }
+.q:last-child { border-bottom: 1px solid var(--line); }
+.q summary { display: grid; grid-template-columns: 26px minmax(0, 1fr) 18px; align-items: baseline; gap: 16px; padding: 24px 0; cursor: pointer; list-style: none;
+  font: 700 clamp(24px, 2.5vw, 38px)/1.04 var(--disp); text-transform: uppercase; }
+.q summary::-webkit-details-marker { display: none; }
+.q summary b { font: 700 18px/1 var(--disp); color: var(--acc); }
+.q summary i { position: relative; align-self: center; width: 18px; height: 18px; transition: transform .45s var(--ease); }
+.q summary i::before, .q summary i::after { content: ""; position: absolute; left: 0; right: 0; top: 8px; height: 2px; background: var(--ink); transition: transform .45s var(--ease), background .2s; }
+.q summary i::after { transform: rotate(90deg); }
+.q[open] summary i { transform: rotate(180deg); }
+.q[open] summary i::after { transform: none; }
+.q[open] summary i::before, .q[open] summary i::after { background: var(--acc); }
+.q > p { max-width: 62ch; padding: 0 34px 28px 42px; color: var(--mute); }
+.q > p a { color: var(--ink); text-underline-offset: 4px; }
+.q[open] > p { animation: q-in .55s var(--ease); }
+@keyframes q-in { from { opacity: 0; transform: translateY(-10px); } }
+@media (hover: hover) { .q summary:hover i::before, .q summary:hover i::after { background: var(--acc); } }
+
+/* ---------- ПОДХОД 06: контакты ---------- */
 .contacts { background: var(--bg2); }
 .places { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 56px 24px; }
 .place__photo { display: block; overflow: hidden; aspect-ratio: 16 / 10; border-radius: 6px; background: var(--panel); }
@@ -332,6 +356,9 @@ ol, ul { padding: 0; list-style: none; }
   .iron__head > .h2 { grid-column: 1 / -1; }
   .iron__count { grid-column: 1 / -1; max-width: 320px; padding-bottom: 0; }
   .hours { grid-template-columns: minmax(0, 1fr); }
+  .faq { grid-template-columns: minmax(0, 1fr); }
+  .faq__head { position: static; }
+  .q > p { padding-right: 0; }
   .dial { justify-self: center; width: min(100%, 440px); }
 }
 @media (max-width: 899px) {
