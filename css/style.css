@@ -140,16 +140,17 @@ ol, ul { padding: 0; list-style: none; }
 .hero__photo { position: absolute; z-index: 0; top: calc(var(--top) + 12px); right: var(--pad); bottom: 132px; width: min(37vw, 540px); overflow: hidden; border-radius: 6px; }
 .hero__photo img { width: 100%; height: 108%; object-fit: cover; object-position: 50% 30%; transform: translateY(calc(var(--py, 0) * -1px)); }
 .hero__photo::after { content: ""; position: absolute; inset: 0; background: linear-gradient(90deg, rgba(18, 19, 20, .62), rgba(18, 19, 20, .1) 62%); }
-.plate { position: absolute; z-index: 3; right: calc(var(--pad) + min(37vw, 540px) - clamp(50px, 5.5vw, 84px)); top: calc(var(--top) + 44px); width: clamp(100px, 11vw, 168px); transform: rotate(calc(var(--r, 0) * 1deg)); }
+.plate { position: absolute; z-index: 3; right: calc(var(--pad) + min(37vw, 540px) - clamp(74px, 7.8vw, 116px)); top: calc(var(--top) + 44px); width: clamp(100px, 11vw, 168px); transform: rotate(calc(var(--r, 0) * 1deg)); }
 .plate svg { animation: spin 26s linear infinite; }
 @keyframes spin { to { transform: rotate(360deg); } }
 .hero__body { position: relative; z-index: 2; align-self: end; padding-bottom: clamp(24px, 3.4vh, 40px); }
-.hero__h1 { font: inherit; }
-.hero__title { display: block; }
 .hero__eyebrow { display: flex; align-items: center; gap: 14px; font: 400 13px/1.4 var(--text); letter-spacing: .14em; text-transform: uppercase; color: var(--mute); }
 .hero__eyebrow::before { content: ""; width: 36px; height: 2px; background: var(--acc); }
-.hero__title { margin: .1em 0 .16em -.02em; font: 800 clamp(72px, min(15.2vw, 27svh), 264px)/.84 var(--disp); text-transform: uppercase; }
+/* заголовок-афиша: «Тренажёрный зал» и «в Махачкале» средним кеглем, «Физрук» — во всю силу */
+.hero__title { margin: .07em 0 .12em -.02em; font: 800 clamp(96px, min(19vw, 30svh), 330px)/.82 var(--disp); text-transform: uppercase; }
 .hero__title em { font-style: normal; color: var(--acc); }
+.hero__title .ln--mid { font-size: .38em; line-height: .98; letter-spacing: .005em; }
+.hero__title .ln--brand { margin-top: -.02em; }
 .ln { display: block; overflow: hidden; padding-top: .07em; margin-top: -.07em; }
 .ln > span { display: block; }
 .hero__row { display: flex; align-items: flex-end; flex-wrap: wrap; gap: 20px 44px; }
@@ -368,7 +369,7 @@ ol, ul { padding: 0; list-style: none; }
   .hero__photo img { object-position: 50% 20%; }
   .hero__photo::after { background: linear-gradient(180deg, rgba(18, 19, 20, .5) 0%, rgba(18, 19, 20, .2) 30%, rgba(18, 19, 20, .9) 68%, var(--bg) 100%); }
   .plate { right: 18px; top: calc(var(--top) + 18px); width: 92px; }
-  .hero__title { font-size: min(18.4vw, 21svh); }
+  .hero__title { font-size: min(30vw, 22svh); }
   .hero__lead { max-width: none; }
   .hero__cta { width: 100%; }
   .hero__cta .btn { flex: 1 1 0; padding: 0 12px; }
