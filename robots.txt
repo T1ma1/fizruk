@@ -2,4 +2,4 @@ User-agent: *
 Allow: /
 Disallow: /privacy.html
 
-Sitemap: https://t1ma1.github.io/fizruk/sitemap.xml
+Sitemap: https://fizruk05.ru/sitemap.xml

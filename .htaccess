@@ -52,12 +52,14 @@ AddDefaultCharset UTF-8
   RewriteCond %{REQUEST_URI} (^|/)\.(?!well-known/)
   RewriteRule ^ - [F,L]
 
-  # Переход на https ВКЛЮЧАТЬ ТОЛЬКО ПОСЛЕ выпуска SSL для домена в панели Beget
-  # (проверка: https://<домен> открывается без предупреждения). Без сертификата этот
-  # переход делает сайт недоступным. Чтобы включить — убрать «# » в трёх строках ниже.
-  # RewriteCond %{HTTPS} !=on
-  # RewriteCond %{HTTP:X-Forwarded-Proto} !https
-  # RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
+  # один адрес для поисковиков: www → без www
+  RewriteCond %{HTTP_HOST} ^www\.(.+)$ [NC]
+  RewriteRule ^ https://%1%{REQUEST_URI} [R=301,L]
+
+  # переход на https: включён 01.12.2026, сертификат Let's Encrypt для fizruk05.ru выпущен (до 27.02.2027, Beget продлевает сам)
+  RewriteCond %{HTTPS} !=on
+  RewriteCond %{HTTP:X-Forwarded-Proto} !https
+  RewriteRule ^ https://%{HTTP_HOST}%{REQUEST_URI} [R=301,L]
 </IfModule>
 
 # отдельная лёгкая страница 404 вместо главной на каждый запрос сканеров
