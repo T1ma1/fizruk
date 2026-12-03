@@ -211,6 +211,7 @@ ol, ul { padding: 0; list-style: none; }
 .hall__rate { font: 700 30px/1 var(--disp); text-align: right; }
 .hall__rate small { font: 400 13px/1.3 var(--text); color: rgba(241, 238, 232, .78); }
 .hall__name { font: 800 clamp(40px, 4.6vw, 76px)/.9 var(--disp); text-transform: uppercase; }
+.hall__name small { display: block; margin-bottom: 10px; font: 500 13px/1.3 var(--text); letter-spacing: .14em; color: rgba(241, 238, 232, .78); }
 .hall__about { margin-top: 10px; max-width: 34ch; min-height: 3.1em; color: rgba(241, 238, 232, .86); }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 18px; }
 .chips li { padding: 6px 11px; font-size: 13px; line-height: 1.2; background: rgba(18, 19, 20, .55); border: 1px solid var(--line2); border-radius: 3px; }
@@ -343,6 +344,7 @@ ol, ul { padding: 0; list-style: none; }
 /* ---------- подвал ---------- */
 .foot { padding: 0 var(--pad) 26px; overflow: hidden; }
 .foot__word { margin: 0 -.04em; font: 900 32.5vw/.78 var(--disp); letter-spacing: .012em; text-align: center; white-space: nowrap; color: #1c1d1f; user-select: none; }
+.foot__about { max-width: 78ch; margin: 22px 0 26px; font-size: 14px; line-height: 1.6; color: var(--mute); }
 .foot__row { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 10px 32px; padding-top: 20px; border-top: 1px solid var(--line); font-size: 13px; color: var(--mute); }
 .foot__row a { text-underline-offset: 4px; }
 
